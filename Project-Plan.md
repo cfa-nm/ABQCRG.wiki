@@ -36,13 +36,13 @@ In completing each task, document the following:
 - Additional tasks which you discovered you needed to do.
 ## Phase 1 <a name="p1"></a>
 ### Environment Setup and Development Process <a name="process_p1"></a>
-- [ ] Set up boards and pages in Github for documentation, work tracking and Guidelines.
-- [ ] Onboard developers. Notify them via Slack. Give permissions to interested developers.
-- [ ] Access dev environment for publishing Wordpress site during development. Give interested developers appropriate level of access.
-- [ ] Aquire place to collaborate on diagrams.
+- [Set up boards and pages in Github for documentation, work tracking and Guidelines.](https://github.com/cfa-nm/ABQCRG/issues/1)
+- Onboard developers. Notify them via Slack. Give permissions to interested developers.
+- Access dev environment for publishing Wordpress site during development. Give interested developers appropriate level of access.
+- Acquire place to collaborate on diagrams.
 ### Printable sheet/card <a name="card_p1"></a>
-- [ ] Make sheet with shortcut information more friendly, so it can be printed directly from Google Sheets.
-- [ ] Review with card users.
+- Make sheet with shortcut information more friendly, so it can be printed directly from Google Sheets.
+- Review with card users.
 ### Import Data Into Wordpress<a name="import_data_p1"></a>
 Don't worry about data cleanup/normalization, yet.
 - [ ] Create tables in wordpress that mirror google sheets.
