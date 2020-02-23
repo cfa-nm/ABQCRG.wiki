@@ -15,7 +15,7 @@ Please read this before working on the ABQCRG project
   * If the work is listed in the project plan, add a link from the plan task to the issue.
 - When you begin work on an issue, assign it to yourself, put it in the In_Progress state, and add an estimated date of completion.
 - Keep the estimate up-to-date.
-## Finishing Issues.
+## Finishing Issues
 Before marking an issue as "Done" on the [Issue Board](https://github.com/cfa-nm/ABQCRG/projects/1), document it on the [Task Documentation Page](https://github.com/cfa-nm/ABQCRG/wiki/Task-Documentation/_edit) page:
 - The name of the issue/task
 - Who worked on it
