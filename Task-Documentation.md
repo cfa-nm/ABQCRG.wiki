@@ -9,5 +9,10 @@ Before marking an issue as "Done", document on this page:
 - Parts of the task that are blocked or left undone.
 - Additional tasks which you discovered that need to be done.
 
-[Set up boards and pages in Github for documentation, work tracking and guidelines](#1)
-- 
+[Set up boards and pages in Github for documentation, work tracking and guidelines](https://github.com/cfa-nm/ABQCRG/issues/1), worked by @ThomasWomack
+- Created repo on the cfa-nm github called "ABQCRG" and issue board, with columns "Todo", "In_Progress" and "Done"
+- Uploaded plan to wiki: https://github.com/cfa-nm/ABQCRG/wiki/Project-Plan
+- Uploaded guidelines to the abqcrg home page: https://github.com/cfa-nm/ABQCRG/wiki
+- Solicited feedback on plan and guidelines from other project leaders.
+- For instructions on working with plan, read guidelines. To change guidelines, discuss on slack or consult project leaders.
+
