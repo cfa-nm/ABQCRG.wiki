@@ -1,6 +1,6 @@
 # Plan for the Albuquerque Coordinated Resource Guide
 
-[Documentation](#documentation)<br>
+[Guidelines](#guidelines)<br>
 [Phase 1](#p1)
 - [Project Management](#management_p1)
 - [Environment Setup and Development Process](#env_p1)
@@ -28,13 +28,8 @@
 
 **Even though tasks are ordered and in phases, they may be done out of order if they are not dependent.**
 
-## Documentation <a name="documentation"></a>
-In completing each task, document the following:
-- How the task was accomplished.
-- What decisions had to be made, and how you made them. (consensus, extensive literature search, went with your gut  etc.)
-- How to manage/alter the work product, e.g. how to start/stop jobs, where configs are stored etc.
-- Parts of the task that are blocked or left undone.
-- Additional tasks which you discovered you needed to do.
+## Guidelines <a name="guidelines"></a>
+- See the [Collaboration Guidelines on the ABQCRG Home Page](https://github.com/cfa-nm/ABQCRG/wiki) for guidlines for working on tasks listed here.
 ## Phase 1 <a name="p1"></a>
 ### Project Management <a name="management_p1"></a>
 - [Set up boards and pages in Github for documentation, work tracking and Guidelines.](https://github.com/cfa-nm/ABQCRG/issues/1)
