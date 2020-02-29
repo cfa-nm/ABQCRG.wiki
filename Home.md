@@ -11,7 +11,7 @@ Please read this before working on the ABQCRG project
 - Be open to collaborating with other people who want to help.
 ## Creating Issues
 - To create an issue, go to Issues >> New, and fill out the name and description.
-  * Add it to the Todo column of the project board.
+  * If you select the ABQCRG project on the right side, it will automatically be put in the Todo state.
   * If the work is listed in the project plan, add a link from the plan task to the issue.
 - When you begin work on an issue, assign it to yourself, put it in the In_Progress state, and add an estimated date of completion.
 - Keep the estimate up-to-date.
