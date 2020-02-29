@@ -9,5 +9,5 @@ Before marking an issue as "Done", document on this page:
 - Parts of the task that are blocked or left undone.
 - Additional tasks which you discovered that need to be done.
 
-- Task: #1
+[Set up boards and pages in Github for documentation, work tracking and guidelines](#1)
 - 
