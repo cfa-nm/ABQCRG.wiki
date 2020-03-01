@@ -32,15 +32,16 @@
 - See the [Collaboration Guidelines on the ABQCRG Home Page](https://github.com/cfa-nm/ABQCRG/wiki) for guidlines for working on tasks listed here.
 ## Phase 1 <a name="p1"></a>
 ### Project Management <a name="management_p1"></a>
-- [Set up boards and pages in Github for documentation, work tracking and Guidelines.](https://github.com/cfa-nm/ABQCRG/issues/1)
-- Onboard developers. Notify them via Slack. Give permissions to interested developers.
-- Access dev environment for publishing Wordpress site during development. Give interested developers appropriate level of access.
+- Access dev environment for publishing Wordpress site during development.
 - Acquire place to collaborate on diagrams.
+- [Set up boards and pages in Github for documentation, work tracking and Guidelines.](https://github.com/cfa-nm/ABQCRG/issues/1)
+- [Onboard developers to Github. Notify them via Slack. Give github permissions to interested developers.](https://github.com/cfa-nm/ABQCRG/issues/6)
 ### Environment Setup <a name="env_p1"></a>
-- Make the development wordpress site resemble production.
-- Get Wordpress configs and pages into github.
-- Determine how to deploy from github into Wordpress site, and how to roll back.
-- Determine how to set up Wordpress and Git on a local machine to allow pulling from Github and testing locally.
+- [Get Wordpress configs and pages from production into github.](https://github.com/cfa-nm/ABQCRG/issues/3)
+- [Deploy from github to wordpress site](https://github.com/cfa-nm/ABQCRG/issues/4)
+- [Make wordpress dev site resemble production.](https://github.com/cfa-nm/ABQCRG/issues/2)
+- [Pull from git to test Wordpress site locally.](https://github.com/cfa-nm/ABQCRG/issues/5)
+- Create, test and document rollback process.
 ### Printable sheet/card <a name="card_p1"></a>
 - Make sheet with shortcut information more friendly, so it can be printed directly from Google Sheets.
 - Review with card users.
