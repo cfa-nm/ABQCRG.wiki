@@ -16,3 +16,13 @@ Before marking an issue as "Done", document on this page:
 - Solicited feedback on plan and guidelines from other project leaders.
 - For instructions on working with plan, read guidelines. To change guidelines, discuss on slack or consult project leaders.
 
+[Make the development wordpress site resemble production](https://github.com/cfa-nm/ABQCRG/issues/2), worked by @ThomasWomack and Kevin
+- How:
+  * Installed "All-in-one WP Migration" Plugin On both prod and dev instances
+  * Used plugin to "Export to File" in production instance
+  * Used plugin to "Import from File" in dev instance
+  * After getting logged out, log back in with "production" instance credentials
+  * Go to Settings >> Permalinks and save permalinks again.
+- Decided on plugin based on advice from Noel
+- Plugin could be useful for managing development in place of a version management repo like github.
+
